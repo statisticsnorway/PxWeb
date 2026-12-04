@@ -122,10 +122,10 @@
       <Version>3.3.1</Version>
     </PackageReference>
     <PackageReference Include="PcAxis.Core">
-      <Version>1.2.7</Version>
+      <Version>1.4.4</Version>
     </PackageReference>
     <PackageReference Include="PCAxis.Menu">
-      <Version>1.0.5</Version>
+      <Version>1.0.6</Version>
     </PackageReference>
     <PackageReference Include="PCAxis.PxExtend">
       <Version>1.0.4</Version>
@@ -134,7 +134,7 @@
       <Version>6.0.1</Version>
     </PackageReference>
     <PackageReference Include="System.Security.Permissions">
-      <Version>8.0.0</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
