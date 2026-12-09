@@ -66,6 +66,9 @@
     <Reference Include="System.Data.OracleClient" />
     <Reference Include="System.DirectoryServices" />
     <Reference Include="System.DirectoryServices.Protocols" />
+    <Reference Include="System.Formats.Asn1, Version=10.0.0.15, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Formats.Asn1.10.0.15\lib\net462\System.Formats.Asn1.dll</HintPath>
+    </Reference>
     <Reference Include="System.IdentityModel" />
     <Reference Include="System.IO.Compression.FileSystem" />
     <Reference Include="System.Net" />
@@ -94,16 +97,16 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Azure.Core">
-      <Version>1.50.0</Version>
+      <Version>1.65.0</Version>
     </PackageReference>
     <PackageReference Include="Azure.Identity">
-      <Version>1.17.1</Version>
+      <Version>1.21.0</Version>
     </PackageReference>
     <PackageReference Include="ClosedXML">
-      <Version>0.97.0</Version>
+      <Version>0.105.1</Version>
     </PackageReference>
     <PackageReference Include="DocumentFormat.OpenXml">
-      <Version>2.16.0</Version>
+      <Version>3.1.1</Version>
     </PackageReference>
     <PackageReference Include="ExcelNumberFormat">
       <Version>1.1.0</Version>
@@ -115,7 +118,7 @@
       <Version>3.5.1</Version>
     </PackageReference>
     <PackageReference Include="log4net">
-      <Version>3.3.1</Version>
+      <Version>3.5.0</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.AspNet.WebApi">
       <Version>5.3.0</Version>
@@ -130,10 +133,10 @@
       <Version>5.3.0</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Bcl.AsyncInterfaces">
-      <Version>10.0.0</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Bcl.Cryptography">
-      <Version>10.0.0</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Bcl.TimeProvider">
       <Version>8.0.1</Version>
@@ -142,10 +145,10 @@
       <Version>4.7.0</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Data.SqlClient">
-      <Version>6.1.3</Version>
+      <Version>7.1.2</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Data.SqlClient.SNI">
-      <Version>6.0.2</Version>
+      <Version>7.1.2</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Extensions.Caching.Abstractions">
       <Version>10.0.0</Version>
@@ -154,40 +157,40 @@
       <Version>10.0.0</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions">
-      <Version>10.0.0</Version>
+      <Version>10.0.10</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions">
-      <Version>10.0.0</Version>
+      <Version>10.0.10</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Extensions.Options">
-      <Version>10.0.0</Version>
+      <Version>10.0.10</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Extensions.Primitives">
-      <Version>10.0.0</Version>
+      <Version>10.0.10</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Identity.Client">
-      <Version>4.81.0</Version>
+      <Version>4.92.0</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Identity.Client.Extensions.Msal">
-      <Version>4.81.0</Version>
+      <Version>4.92.0</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.IdentityModel.Abstractions">
-      <Version>8.15.0</Version>
+      <Version>8.23.0</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens">
-      <Version>8.15.0</Version>
+      <Version>8.23.0</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.IdentityModel.Logging">
-      <Version>8.15.0</Version>
+      <Version>8.23.0</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.IdentityModel.Protocols">
-      <Version>8.15.0</Version>
+      <Version>8.23.0</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect">
-      <Version>8.15.0</Version>
+      <Version>8.23.0</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.IdentityModel.Tokens">
-      <Version>8.15.0</Version>
+      <Version>8.23.0</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Web.Infrastructure">
       <Version>2.0.0</Version>
@@ -214,31 +217,31 @@
       <Version>3.3.1</Version>
     </PackageReference>
     <PackageReference Include="Oracle.ManagedDataAccess.Core">
-      <Version>2.19.290</Version>
+      <Version>2.19.330</Version>
     </PackageReference>
     <PackageReference Include="PcAxis.Core">
-      <Version>1.2.7</Version>
+      <Version>1.4.4</Version>
     </PackageReference>
     <PackageReference Include="PCAxis.Menu">
-      <Version>1.0.5</Version>
+      <Version>1.0.6</Version>
     </PackageReference>
     <PackageReference Include="PCAxis.Menu.ConfigDatamodelMenu">
-      <Version>1.0.10</Version>
+      <Version>1.0.11</Version>
     </PackageReference>
     <PackageReference Include="PCAxis.Menu.MsSqlDatamodelMenu">
-      <Version>1.0.6</Version>
+      <Version>1.0.7</Version>
     </PackageReference>
     <PackageReference Include="PCAxis.Menu.OracleDatamodelMenu">
-      <Version>1.0.6</Version>
+      <Version>1.0.7</Version>
     </PackageReference>
     <PackageReference Include="PCAxis.Metadata">
-      <Version>1.0.5</Version>
+      <Version>1.0.6</Version>
     </PackageReference>
     <PackageReference Include="PcAxis.Query">
-      <Version>1.0.10</Version>
+      <Version>1.0.14</Version>
     </PackageReference>
     <PackageReference Include="PcAxis.Sql">
-      <Version>1.5.2</Version>
+      <Version>1.8.0</Version>
     </PackageReference>
     <PackageReference Include="Px.Dcat">
       <Version>2.0.6</Version>
@@ -256,31 +259,31 @@
       <Version>4.6.1</Version>
     </PackageReference>
     <PackageReference Include="System.ClientModel">
-      <Version>1.8.1</Version>
+      <Version>1.17.0</Version>
     </PackageReference>
     <PackageReference Include="System.Configuration.ConfigurationManager">
-      <Version>10.0.0</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.Data.Common">
       <Version>4.3.0</Version>
     </PackageReference>
     <PackageReference Include="System.Diagnostics.DiagnosticSource">
-      <Version>10.0.0</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.Diagnostics.PerformanceCounter">
-      <Version>8.0.1</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.DirectoryServices">
       <Version>8.0.0</Version>
     </PackageReference>
     <PackageReference Include="System.DirectoryServices.Protocols">
-      <Version>8.0.2</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.Formats.Asn1">
-      <Version>10.0.0</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.IdentityModel.Tokens.Jwt">
-      <Version>8.15.0</Version>
+      <Version>8.23.0</Version>
     </PackageReference>
     <PackageReference Include="System.IO">
       <Version>4.3.0</Version>
@@ -292,13 +295,13 @@
       <Version>4.3.0</Version>
     </PackageReference>
     <PackageReference Include="System.IO.Packaging">
-      <Version>8.0.1</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.Memory">
       <Version>4.6.3</Version>
     </PackageReference>
     <PackageReference Include="System.Memory.Data">
-      <Version>8.0.1</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.Net.Http">
       <Version>4.3.4</Version>
@@ -331,22 +334,22 @@
       <Version>4.3.0</Version>
     </PackageReference>
     <PackageReference Include="System.Security.Cryptography.Pkcs">
-      <Version>10.0.0</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.Security.Cryptography.Primitives">
       <Version>4.3.0</Version>
     </PackageReference>
     <PackageReference Include="System.Security.Cryptography.ProtectedData">
-      <Version>9.0.4</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.Security.Cryptography.X509Certificates">
       <Version>4.3.2</Version>
     </PackageReference>
     <PackageReference Include="System.Security.Cryptography.Xml">
-      <Version>8.0.3</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.Security.Permissions">
-      <Version>8.0.0</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.Security.Principal.Windows">
       <Version>5.0.0</Version>
@@ -355,16 +358,16 @@
       <Version>4.3.0</Version>
     </PackageReference>
     <PackageReference Include="System.Text.Encodings.Web">
-      <Version>8.0.0</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.Text.Json">
-      <Version>8.0.6</Version>
+      <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.Threading.Tasks.Extensions">
       <Version>4.6.3</Version>
     </PackageReference>
     <PackageReference Include="System.ValueTuple">
-      <Version>4.6.1</Version>
+      <Version>4.6.2</Version>
     </PackageReference>
     <PackageReference Include="Ude.NetStandard">
       <Version>1.2.0</Version>
@@ -522,6 +525,11 @@
     <None Include="compilerconfig.json.defaults">
       <DependentUpon>compilerconfig.json</DependentUpon>
     </None>
+    <None Include="Scripts\jquery-3.7.1.intellisense.js" />
+    <Content Include="Scripts\jquery-3.7.1.js" />
+    <Content Include="Scripts\jquery-3.7.1.min.js" />
+    <Content Include="Scripts\jquery-3.7.1.slim.js" />
+    <Content Include="Scripts\jquery-3.7.1.slim.min.js" />
     <Content Include="Search.aspx" />
     <Content Include="TableList.aspx" />
     <Content Include="UserControls\AccordianAboutTableControl.ascx" />
@@ -532,6 +540,8 @@
     <Content Include="UserControls\SearchControl.ascx" />
     <Content Include="UserControls\VariableOverviewControl.ascx" />
     <Content Include="web.config" />
+    <Content Include="Scripts\jquery-3.7.1.slim.min.map" />
+    <Content Include="Scripts\jquery-3.7.1.min.map" />
     <None Include="web.Debug.config">
       <DependentUpon>web.config</DependentUpon>
     </None>
