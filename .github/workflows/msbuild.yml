@@ -1,13 +1,12 @@
-name: MSBuild
+name: MSBuild and Test
 
 on: push
 
 permissions:
   contents: read
-  
+
 jobs:
   build:
-
     runs-on: windows-2022
 
     strategy:
@@ -15,21 +14,25 @@ jobs:
         configuration: [Debug, Release]
 
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: microsoft/setup-msbuild@30375c66a4eea26614e0d39710365f22f8b0af57 # v3.0.0
 
-    - uses: microsoft/setup-msbuild@30375c66a4eea26614e0d39710365f22f8b0af57 # v3.0.0
+      - uses: NuGet/setup-nuget@fd55a6f3b34392fa83fde1454582407d8c714123 # v4.0
 
-    - uses: NuGet/setup-nuget@fd55a6f3b34392fa83fde1454582407d8c714123 # v4.0
+      - name: Restore NuGet packages
+        run: nuget restore PCAxis.PX-Web.sln
 
-    - name: Restore NuGet packages
-      run: nuget restore PCAxis.PX-Web.sln
+      - name: Build the application
+        run: msbuild /p:Configuration=$env:Configuration  PCAxis.PX-Web.sln
+        env:
+          Configuration: ${{ matrix.configuration }}
 
-    - name: Build the application
-      run: msbuild /p:Configuration=$env:Configuration  PCAxis.PX-Web.sln
-      env:
-        Configuration: ${{ matrix.configuration }}
-        
+      - name: Test the application
+        run: dotnet test PxWeb.Test/PxWeb.Test.csproj --configuration $env:Configuration --no-build --no-restore
+        env:
+          Configuration: ${{ matrix.configuration }}
+
     #- name: Create a file
     #  run: echo "I won't live long" > my_file.txt
 
