@@ -95,6 +95,9 @@
     <PackageReference Include="Microsoft.AspNetCore.WebUtilities">
       <Version>2.3.14</Version>
     </PackageReference>
+    <PackageReference Include="Microsoft.Bcl.Cryptography">
+      <Version>10.0.16</Version>
+    </PackageReference>
     <PackageReference Include="Microsoft.Bcl.HashCode">
       <Version>6.0.0</Version>
     </PackageReference>
