@@ -1590,7 +1590,6 @@
     <Content Include="Resources\Doc\Installation-pxweb.docx" />
     <Content Include="Resources\Doc\pxweb-API.docx" />
     <Content Include="Resources\Doc\Release notes PX-Web 2019 V1.docx" />
-    <None Include="packages.config" />
     <None Include="Resources\Styles\jQuery\tablesorter\blue.zip" />
     <Content Include="SavedQueryHandler.ashx" />
     <Content Include="Resources\Styles\scss\color-themes\_dark.scss" />
