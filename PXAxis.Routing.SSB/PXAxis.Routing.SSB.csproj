@@ -119,7 +119,7 @@
       <Version>10.0.15</Version>
     </PackageReference>
     <PackageReference Include="System.Diagnostics.PerformanceCounter">
-      <Version>10.0.15</Version>
+      <Version>10.0.16</Version>
     </PackageReference>
     <PackageReference Include="System.DirectoryServices">
       <Version>8.0.0</Version>
