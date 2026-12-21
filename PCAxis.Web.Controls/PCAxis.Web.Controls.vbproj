@@ -761,7 +761,7 @@
       <Version>6.0.1</Version>
     </PackageReference>
     <PackageReference Include="System.Security.Permissions">
-      <Version>10.0.15</Version>
+      <Version>10.0.16</Version>
     </PackageReference>
   </ItemGroup>
   <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
