@@ -244,7 +244,7 @@
       <Version>1.8.1</Version>
     </PackageReference>
     <PackageReference Include="Px.Dcat">
-      <Version>2.0.6</Version>
+      <Version>2.0.8</Version>
     </PackageReference>
     <PackageReference Include="PXWeb.SavedQuery.MsSql">
       <Version>1.0.5</Version>
