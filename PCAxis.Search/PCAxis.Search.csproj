@@ -98,7 +98,7 @@
       <Version>2.3.14</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.AspNetCore.WebUtilities">
-      <Version>2.3.14</Version>
+      <Version>2.3.15</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Bcl.AsyncInterfaces">
       <Version>10.0.16</Version>
