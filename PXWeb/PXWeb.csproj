@@ -250,7 +250,7 @@
       <Version>1.0.5</Version>
     </PackageReference>
     <PackageReference Include="PXWeb.SavedQuery.Oracle">
-      <Version>1.0.7</Version>
+      <Version>1.0.8</Version>
     </PackageReference>
     <PackageReference Include="SixLabors.Fonts">
       <Version>1.0.1</Version>
