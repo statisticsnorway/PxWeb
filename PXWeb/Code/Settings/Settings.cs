@@ -308,6 +308,8 @@ namespace PXWeb
                 XmlDocument xdoc = new XmlDocument();
                 xdoc.Load(_path);
 
+                _logger.Info("XmlDocument loaded.");
+
                 xpath = "/settings/general";
                 node = xdoc.SelectSingleNode(xpath);
                 _generalSettings = new GeneralSettings(node);
