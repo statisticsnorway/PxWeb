@@ -302,11 +302,12 @@ namespace PXWeb
 
             try
             {
-                _logger.Info("Load settings file (settings.config) started");
+                _logger.Info("Load settings file (setting.config) started");
 
                 //Load settings-file
                 XmlDocument xdoc = new XmlDocument();
                 xdoc.Load(_path);
+                _logger.Info("Load settings file (setting.config) completed");
 
                 xpath = "/settings/general";
                 node = xdoc.SelectSingleNode(xpath);
@@ -337,7 +338,7 @@ namespace PXWeb
             }
             catch (System.Exception ex)
             {
-                _logger.Error("::LoadSettings() : Error when loading settings : " + ex.Message);
+                _logger.Error("::LoadSettings() : Error when loading settings", ex);
                 return false;
             }
 
