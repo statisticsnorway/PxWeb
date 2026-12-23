@@ -247,7 +247,7 @@
       <Version>2.0.6</Version>
     </PackageReference>
     <PackageReference Include="PXWeb.SavedQuery.MsSql">
-      <Version>1.0.5</Version>
+      <Version>1.0.7</Version>
     </PackageReference>
     <PackageReference Include="PXWeb.SavedQuery.Oracle">
       <Version>1.0.7</Version>
