@@ -282,7 +282,7 @@ namespace PXWeb
                 _logger.Error("Settings-file '" + path + "' does not exist");
                 throw new System.Exception();
             }
-
+            _logger.Info("Settings-file '" + path + "' exists");
             _path = path;
             _databases = new Dictionary<string, IDatabaseSettings>();
             _dbFileUpdate = new Dictionary<string, DateTime>();
@@ -299,40 +299,87 @@ namespace PXWeb
         {
             string xpath;
             XmlNode node;
+            XmlNode settingsRoot;
 
             try
             {
-                _logger.Info("Load settings file (settings.config) started");
+                _logger.Info("Load settings file '" + _path + "' started");
 
                 //Load settings-file
                 XmlDocument xdoc = new XmlDocument();
                 xdoc.Load(_path);
+                _logger.Info("Settings-file loaded.");
+
+                settingsRoot = xdoc.SelectSingleNode("/settings");
+                if (settingsRoot == null)
+                {
+                    _logger.Error("Settings-file is missing root node '/settings'.");
+                    return false;
+                }
+
+                if (!settingsRoot.HasChildNodes)
+                {
+                    _logger.Error("Settings-file root '/settings' does not contain any child sections.");
+                    return false;
+                }
 
                 xpath = "/settings/general";
                 node = xdoc.SelectSingleNode(xpath);
+                if (node == null)
+                {
+                    _logger.Error("Missing settings section: " + xpath);
+                    return false;
+                }
                 _generalSettings = new GeneralSettings(node);
 
                 xpath = "/settings/menu";
                 node = xdoc.SelectSingleNode(xpath);
+                if (node == null)
+                {
+                    _logger.Error("Missing settings section: " + xpath);
+                    return false;
+                }
                 _menuSettings = new MenuSettings(node);
 
                 xpath = "/settings/selection";
                 node = xdoc.SelectSingleNode(xpath);
+                if (node == null)
+                {
+                    _logger.Error("Missing settings section: " + xpath);
+                    return false;
+                }
                 _selectionSettings = new SelectionSettings(node);
 
                 xpath = "/settings/presentation";
                 node = xdoc.SelectSingleNode(xpath);
+                if (node == null)
+                {
+                    _logger.Error("Missing settings section: " + xpath);
+                    return false;
+                }
                 _presentationSettings = new PresentationSettings(node);
 
                 xpath = "/settings/features";
                 //node = xdoc.SelectSingleNode(xpath);
                 node = SettingsHelper.GetNode(xdoc, xpath);
+                if (node == null)
+                {
+                    _logger.Error("Missing settings section: " + xpath);
+                    return false;
+                }
                 _featuresSettings = new FeaturesSettings(node);
 
                 xpath = "/settings/navigation";
                 //node = SettingsHelper.GetNode(xdoc, xpath);
                 node = xdoc.SelectSingleNode(xpath);
+                if (node == null)
+                {
+                    _logger.Error("Missing settings section: " + xpath);
+                    return false;
+                }
                 _navigationSettings = new NavigationSettings(node);
+
+                _logger.Info("Settings sections loaded: general, menu, selection, presentation, features, navigation.");
 
             }
             catch (System.Exception ex)
