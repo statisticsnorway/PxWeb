@@ -217,7 +217,7 @@
       <Version>3.3.1</Version>
     </PackageReference>
     <PackageReference Include="Oracle.ManagedDataAccess.Core">
-      <Version>2.19.330</Version>
+      <Version>2.19.331</Version>
     </PackageReference>
     <PackageReference Include="PcAxis.Core">
       <Version>1.4.4</Version>
