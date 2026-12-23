@@ -748,6 +748,7 @@
     <Folder Include="CommandBarFunctions\Sort\" />
   </ItemGroup>
   <ItemGroup>
+    <PackageReference Include="log4net" Version="3.6.0" />
     <PackageReference Include="PCAxis.Menu">
       <Version>1.0.6</Version>
     </PackageReference>
