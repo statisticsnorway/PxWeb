@@ -97,7 +97,7 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Azure.Core">
-      <Version>1.65.0</Version>
+      <Version>1.65.1</Version>
     </PackageReference>
     <PackageReference Include="Azure.Identity">
       <Version>1.21.0</Version>
@@ -259,7 +259,7 @@
       <Version>4.6.1</Version>
     </PackageReference>
     <PackageReference Include="System.ClientModel">
-      <Version>1.17.0</Version>
+      <Version>1.17.1</Version>
     </PackageReference>
     <PackageReference Include="System.Configuration.ConfigurationManager">
       <Version>10.0.15</Version>
